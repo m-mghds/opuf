@@ -1,4 +1,4 @@
-# OPUF: Obfuscated Physically Unclonable Function
+# OPUF: Obfuscated Physical Unclonable Function
 
 This repository contains the simulation code for the **Obfuscated Physical Unclonable Function (OPUF)** proposed in our paper.
 
